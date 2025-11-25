@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "The Grand Adventure",
+    "genre": "Action",
+    "duration": 120,
+    "rating": "PG-13",
+    "description": "An epic journey across uncharted territories",
+    "poster": "https://via.placeholder.com/300x450/FF6B6B/FFFFFF?text=The+Grand+Adventure",
+    "showtimes": [
+      {
+        "id": 1,
+        "time": "14:00",
+        "availableSeats": 50
+      },
+      {
+        "id": 2,
+        "time": "17:30",
+        "availableSeats": 50
+      },
+      {
+        "id": 3,
+        "time": "20:00",
+        "availableSeats": 50
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Love in Paris",
+    "genre": "Romance",
+    "duration": 105,
+    "rating": "PG",
+    "description": "A heartwarming tale of love in the city of lights",
+    "poster": "https://via.placeholder.com/300x450/FF69B4/FFFFFF?text=Love+in+Paris",
+    "showtimes": [
+      {
+        "id": 4,
+        "time": "15:00",
+        "availableSeats": 40
+      },
+      {
+        "id": 5,
+        "time": "18:00",
+        "availableSeats": 40
+      },
+      {
+        "id": 6,
+        "time": "21:00",
+        "availableSeats": 40
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Mystery of the Night",
+    "genre": "Thriller",
+    "duration": 115,
+    "rating": "R",
+    "description": "A gripping thriller that will keep you on the edge of your seat",
+    "poster": "https://via.placeholder.com/300x450/4A4A4A/FFFFFF?text=Mystery+of+the+Night",
+    "showtimes": [
+      {
+        "id": 7,
+        "time": "16:00",
+        "availableSeats": 45
+      },
+      {
+        "id": 8,
+        "time": "19:00",
+        "availableSeats": 45
+      },
+      {
+        "id": 9,
+        "time": "22:00",
+        "availableSeats": 45
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Cosmic Journey",
+    "genre": "Sci-Fi",
+    "duration": 140,
+    "rating": "PG-13",
+    "description": "Explore the universe in this stunning space adventure",
+    "poster": "https://via.placeholder.com/300x450/4169E1/FFFFFF?text=Cosmic+Journey",
+    "showtimes": [
+      {
+        "id": 10,
+        "time": "13:00",
+        "availableSeats": 60
+      },
+      {
+        "id": 11,
+        "time": "16:30",
+        "availableSeats": 60
+      },
+      {
+        "id": 12,
+        "time": "20:30",
+        "availableSeats": 60
+      }
+    ]
+  }
+]
