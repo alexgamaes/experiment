@@ -1,0 +1,20 @@
+{
+  "name": "cinema-presidenta",
+  "version": "1.0.0",
+  "description": "Cinema booking application for Cinema Presidenta",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "cd client && npm start",
+    "install-client": "cd client && npm install",
+    "dev": "node server/server.js"
+  },
+  "keywords": ["cinema", "booking", "movies"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}
